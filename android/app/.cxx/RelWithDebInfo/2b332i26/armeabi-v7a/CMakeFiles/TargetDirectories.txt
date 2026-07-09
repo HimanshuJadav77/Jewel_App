@@ -1,0 +1,2 @@
+C:/my pro/bhagwatiadmin/bhagwatiadminmb/android/app/.cxx/RelWithDebInfo/2b332i26/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/my pro/bhagwatiadmin/bhagwatiadminmb/android/app/.cxx/RelWithDebInfo/2b332i26/armeabi-v7a/CMakeFiles/rebuild_cache.dir

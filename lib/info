@@ -1,0 +1,8 @@
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Tirth\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: E6:D1:EC:66:77:99:68:0B:0E:9F:E7:48:9D:EA:A3:2F
+SHA1: 64:8E:6B:29:14:A9:CE:D3:21:E0:FF:09:F8:AA:97:76:CB:43:9B:C4
+SHA-256: BE:A4:23:3B:A2:61:2D:88:BC:B1:52:A8:A9:06:D6:3C:F8:6B:E3:5D:1E:FC:2B:D5:9F:B7:D8:7A:3C:FE:4F:70
+Valid until: Friday, 20 November, 2054
