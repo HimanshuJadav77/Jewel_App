@@ -1,4 +1,4 @@
-package com.jewelbook.bhagwatiadmin
+package com.bhagwati.admin
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -8,7 +8,7 @@
 PRODUCT_NAME = bhagwati
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.jewelbook.bhagwati
+PRODUCT_BUNDLE_IDENTIFIER = com.bhagwati.admin
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2025 com.jewelbook. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2025 Bhagwati Jewellers. All rights reserved.
